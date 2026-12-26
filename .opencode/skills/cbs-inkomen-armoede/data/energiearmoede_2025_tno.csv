@@ -1,0 +1,342 @@
+code,naam,energiearm
+GM1680,Aa en Hunze,4.8
+GM0358,Aalsmeer,3.6
+GM0197,Aalten,4.6
+GM0059,Achtkarspelen,9.3
+GM0482,Alblasserdam,4.6
+GM0613,Albrandswaard,2.5
+GM0361,Alkmaar,5.9
+GM0141,Almelo,9.7
+GM0034,Almere,4.7
+GM0484,Alphen aan den Rijn,3.8
+GM1723,Alphen-Chaam,3.2
+GM1959,Altena,3.5
+GM0060,Ameland,5.1
+GM0307,Amersfoort,4.3
+GM0362,Amstelveen,5.2
+GM0363,Amsterdam,9.9
+GM0200,Apeldoorn,5.1
+GM0202,Arnhem,10.1
+GM0106,Assen,5.7
+GM0743,Asten,3.8
+GM0744,Baarle-Nassau,4.7
+GM0308,Baarn,4.1
+GM0489,Barendrecht,2.3
+GM0203,Barneveld,3.2
+GM0888,Beek (LI),4.7
+GM1954,Beekdaelen,4.9
+GM0889,Beesel,5.0
+GM1945,Berg en Dal,5.6
+GM1724,Bergeijk,2.9
+GM0893,Bergen (LI),3.6
+GM0373,Bergen (NH),3.9
+GM0748,Bergen op Zoom,6.3
+GM1859,Berkelland,4.7
+GM1721,Bernheze,3.0
+GM0753,Best,3.2
+GM0209,Beuningen,3.9
+GM0375,Beverwijk,4.7
+GM0310,De Bilt,4.4
+GM1728,Bladel,3.1
+GM0376,Blaricum,3.2
+GM0377,Bloemendaal,3.5
+GM1901,Bodegraven-Reeuwijk,3.2
+GM0755,Boekel,3.1
+GM1681,Borger-Odoorn,5.7
+GM0147,Borne,3.7
+GM0654,Borsele,3.1
+GM0757,Boxtel,3.6
+GM0758,Breda,6.5
+GM1876,Bronckhorst,4.2
+GM0213,Brummen,4.2
+GM0899,Brunssum,7.9
+GM0312,Bunnik,2.0
+GM0313,Bunschoten,2.6
+GM0214,Buren,3.5
+GM0502,Capelle aan den IJssel,7.1
+GM0383,Castricum,2.3
+GM0109,Coevorden,5.7
+GM1706,Cranendonck,4.4
+GM0216,Culemborg,3.6
+GM0148,Dalfsen,3.0
+GM1891,Dantumadiel,6.6
+GM0503,Delft,8.5
+GM0762,Deurne,3.5
+GM0150,Deventer,6.6
+GM0384,Diemen,5.0
+GM1980,Dijk en Waard,2.9
+GM1774,Dinkelland,4.0
+GM0221,Doesburg,7.1
+GM0222,Doetinchem,6.2
+GM0766,Dongen,3.4
+GM0505,Dordrecht,7.3
+GM0498,Drechterland,3.4
+GM1719,Drimmelen,3.5
+GM0303,Dronten,3.7
+GM0225,Druten,4.0
+GM0226,Duiven,5.3
+GM1711,Echt-Susteren,4.8
+GM0385,Edam-Volendam,2.9
+GM0228,Ede,4.1
+GM0317,Eemnes,3.0
+GM1979,Eemsdelta,8.3
+GM0770,Eersel,3.1
+GM1903,Eijsden-Margraten,3.3
+GM0772,Eindhoven,7.3
+GM0230,Elburg,3.7
+GM0114,Emmen,7.0
+GM0388,Enkhuizen,5.4
+GM0153,Enschede,11.3
+GM0232,Epe,4.5
+GM0233,Ermelo,3.8
+GM0777,Etten-Leur,4.2
+GM1940,De Fryske Marren,5.0
+GM0779,Geertruidenberg,3.8
+GM1771,Geldrop-Mierlo,4.6
+GM1652,Gemert-Bakel,3.9
+GM0907,Gennep,4.4
+GM0784,Gilze en Rijen,4.4
+GM1924,Goeree-Overflakkee,4.2
+GM0664,Goes,4.9
+GM0785,Goirle,3.7
+GM1942,Gooise Meren,5.1
+GM0512,Gorinchem,5.1
+GM0513,Gouda,5.5
+GM0518,'s-Gravenhage,9.4
+GM0014,Groningen,8.6
+GM1729,Gulpen-Wittem,4.8
+GM0158,Haaksbergen,4.0
+GM0392,Haarlem,5.9
+GM0394,Haarlemmermeer,2.8
+GM1655,Halderberge,4.7
+GM0160,Hardenberg,4.1
+GM0243,Harderwijk,4.6
+GM0523,Hardinxveld-Giessendam,2.7
+GM0072,Harlingen,6.4
+GM0244,Hattem,3.3
+GM0396,Heemskerk,4.2
+GM0397,Heemstede,3.6
+GM0246,Heerde,3.2
+GM0074,Heerenveen,6.4
+GM0917,Heerlen,12.1
+GM1658,Heeze-Leende,2.4
+GM0399,Heiloo,2.0
+GM0400,Den Helder,6.8
+GM0163,Hellendoorn,3.4
+GM0794,Helmond,6.9
+GM0531,Hendrik-Ido-Ambacht,2.8
+GM0164,Hengelo (OV),7.0
+GM0796,'s-Hertogenbosch,5.3
+GM0252,Heumen,3.1
+GM0797,Heusden,4.7
+GM0534,Hillegom,3.4
+GM0798,Hilvarenbeek,3.0
+GM0402,Hilversum,5.9
+GM1963,Hoeksche Waard,3.2
+GM1735,Hof van Twente,4.7
+GM1966,Het Hogeland,7.6
+GM1911,Hollands Kroon,4.0
+GM0118,Hoogeveen,6.0
+GM0405,Hoorn,5.0
+GM1507,Horst aan de Maas,2.9
+GM0321,Houten,2.2
+GM0406,Huizen,4.6
+GM0677,Hulst,5.0
+GM0353,IJsselstein,3.2
+GM1884,Kaag en Braassem,3.3
+GM0166,Kampen,4.9
+GM0678,Kapelle,2.9
+GM0537,Katwijk,3.2
+GM0928,Kerkrade,9.4
+GM1598,Koggenland,2.9
+GM0542,Krimpen aan den IJssel,3.2
+GM1931,Krimpenerwaard,3.5
+GM1659,Laarbeek,4.0
+GM1982,Land van Cuijk,4.0
+GM0882,Landgraaf,7.1
+GM0415,Landsmeer,4.6
+GM1621,Lansingerland,2.2
+GM0417,Laren (NH),4.8
+GM0080,Leeuwarden,9.2
+GM0546,Leiden,7.3
+GM0547,Leiderdorp,3.0
+GM1916,Leidschendam-Voorburg,6.0
+GM0995,Lelystad,6.4
+GM1640,Leudal,3.5
+GM0327,Leusden,2.3
+GM1705,Lingewaard,3.0
+GM0553,Lisse,2.7
+GM0262,Lochem,4.9
+GM0809,Loon op Zand,4.0
+GM0331,Lopik,3.1
+GM0168,Losser,5.7
+GM0263,Maasdriel,3.4
+GM1641,Maasgouw,3.6
+GM1991,Maashorst,3.7
+GM0556,Maassluis,4.8
+GM0935,Maastricht,9.1
+GM0420,Medemblik,3.3
+GM0938,Meerssen,4.3
+GM1948,Meierijstad,3.4
+GM0119,Meppel,5.9
+GM0687,Middelburg (ZE),5.0
+GM1842,Midden-Delfland,2.3
+GM1731,Midden-Drenthe,4.2
+GM1952,Midden-Groningen,8.1
+GM1709,Moerdijk,4.3
+GM1978,Molenlanden,3.0
+GM1955,Montferland,4.2
+GM0335,Montfoort,2.5
+GM0944,Mook en Middelaar,2.9
+GM1740,Neder-Betuwe,3.9
+GM0946,Nederweert,3.9
+GM0356,Nieuwegein,5.7
+GM0569,Nieuwkoop,3.5
+GM0267,Nijkerk,3.3
+GM0268,Nijmegen,7.8
+GM1930,Nissewaard,5.1
+GM1970,Noardeast-Fryslân,7.1
+GM1695,Noord-Beveland,4.0
+GM1699,Noordenveld,4.7
+GM0171,Noordoostpolder,4.5
+GM0575,Noordwijk,3.0
+GM0820,"Nuenen, Gerwen en Nederwetten",2.6
+GM0302,Nunspeet,4.1
+GM0579,Oegstgeest,3.1
+GM0823,Oirschot,3.3
+GM0824,Oisterwijk,3.7
+GM1895,Oldambt,9.7
+GM0269,Oldebroek,4.1
+GM0173,Oldenzaal,5.7
+GM1773,Olst-Wijhe,3.7
+GM0175,Ommen,3.8
+GM1586,Oost Gelre,3.5
+GM0826,Oosterhout,4.3
+GM0085,Ooststellingwerf,5.9
+GM0431,Oostzaan,3.6
+GM0432,Opmeer,3.4
+GM0086,Opsterland,5.5
+GM0828,Oss,5.2
+GM1509,Oude IJsselstreek,4.9
+GM0437,Ouder-Amstel,3.9
+GM0589,Oudewater,4.1
+GM1734,Overbetuwe,4.0
+GM0590,Papendrecht,4.8
+GM1894,Peel en Maas,3.2
+GM0765,Pekela,9.4
+GM1926,Pijnacker-Nootdorp,2.4
+GM0439,Purmerend,5.8
+GM0273,Putten,4.1
+GM0177,Raalte,3.6
+GM0703,Reimerswaal,3.9
+GM0274,Renkum,5.9
+GM0339,Renswoude,2.7
+GM1667,Reusel-De Mierden,3.1
+GM0275,Rheden,7.5
+GM0340,Rhenen,3.7
+GM0597,Ridderkerk,4.9
+GM1742,Rijssen-Holten,3.9
+GM0603,Rijswijk (ZH),6.0
+GM1669,Roerdalen,4.2
+GM0957,Roermond,6.9
+GM0736,De Ronde Venen,3.0
+GM1674,Roosendaal,5.9
+GM0599,Rotterdam,11.4
+GM0840,Rucphen,5.6
+GM0441,Schagen,3.2
+GM0279,Scherpenzeel,3.0
+GM0606,Schiedam,8.1
+GM0088,Schiermonnikoog,4.6
+GM1676,Schouwen-Duiveland,4.2
+GM0965,Simpelveld,5.8
+GM0845,Sint-Michielsgestel,2.8
+GM1883,Sittard-Geleen,8.1
+GM0610,Sliedrecht,5.8
+GM1714,Sluis,5.7
+GM0090,Smallingerland,7.9
+GM0342,Soest,3.9
+GM0847,Someren,3.4
+GM0848,Son en Breugel,2.4
+GM0037,Stadskanaal,8.2
+GM0180,Staphorst,2.8
+GM0532,Stede Broec,3.2
+GM0851,Steenbergen,4.4
+GM1708,Steenwijkerland,5.2
+GM0971,Stein (LI),3.9
+GM1904,Stichtse Vecht,3.3
+GM1900,Súdwest-Fryslân,6.6
+GM0715,Terneuzen,6.2
+GM0093,Terschelling,4.4
+GM0448,Texel,3.8
+GM1525,Teylingen,2.6
+GM0716,Tholen,4.5
+GM0281,Tiel,6.1
+GM0855,Tilburg,7.4
+GM0183,Tubbergen,3.8
+GM1700,Twenterand,5.4
+GM1730,Tynaarlo,3.9
+GM0737,Tytsjerksteradiel,5.4
+GM0450,Uitgeest,2.5
+GM0451,Uithoorn,4.1
+GM0184,Urk,3.8
+GM0344,Utrecht,6.6
+GM1581,Utrechtse Heuvelrug,3.9
+GM0981,Vaals,13.5
+GM0994,Valkenburg aan de Geul,6.0
+GM0858,Valkenswaard,4.0
+GM0047,Veendam,8.1
+GM0345,Veenendaal,5.5
+GM0717,Veere,2.8
+GM0861,Veldhoven,3.0
+GM0453,Velsen,5.9
+GM0983,Venlo,6.6
+GM0984,Venray,4.4
+GM1961,Vijfheerenlanden,3.8
+GM0622,Vlaardingen,6.5
+GM0096,Vlieland,2.9
+GM0718,Vlissingen,6.6
+GM0986,Voerendaal,4.8
+GM1992,Voorne aan Zee,3.6
+GM0626,Voorschoten,4.0
+GM0285,Voorst,4.0
+GM0865,Vught,3.9
+GM1949,Waadhoeke,6.4
+GM0866,Waalre,3.5
+GM0867,Waalwijk,4.8
+GM0627,Waddinxveen,3.5
+GM0289,Wageningen,5.7
+GM0629,Wassenaar,5.2
+GM0852,Waterland,3.4
+GM0988,Weert,4.7
+GM1960,West Betuwe,3.2
+GM0668,West Maas en Waal,3.1
+GM1969,Westerkwartier,5.2
+GM1701,Westerveld,4.0
+GM0293,Westervoort,6.8
+GM1950,Westerwolde,8.5
+GM1783,Westland,3.2
+GM0098,Weststellingwerf,5.9
+GM0189,Wierden,3.4
+GM0296,Wijchen,4.4
+GM1696,Wijdemeren,3.4
+GM0352,Wijk bij Duurstede,3.2
+GM0294,Winterswijk,6.0
+GM0873,Woensdrecht,5.0
+GM0632,Woerden,2.9
+GM1690,De Wolden,3.9
+GM0880,Wormerland,3.8
+GM0351,Woudenberg,2.3
+GM0479,Zaanstad,6.4
+GM0297,Zaltbommel,3.9
+GM0473,Zandvoort,8.1
+GM0050,Zeewolde,2.4
+GM0355,Zeist,5.7
+GM0299,Zevenaar,5.5
+GM0637,Zoetermeer,5.2
+GM0638,Zoeterwoude,1.8
+GM1892,Zuidplas,3.5
+GM0879,Zundert,3.7
+GM0301,Zutphen,6.6
+GM1896,Zwartewaterland,3.6
+GM0642,Zwijndrecht,5.7
+GM0193,Zwolle,5.1

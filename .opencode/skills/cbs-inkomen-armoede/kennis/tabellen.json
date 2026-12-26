@@ -1,0 +1,728 @@
+{
+ "gecontroleerd": "2026-12-26",
+ "fusies": [
+  {
+   "oud": "Appingedam",
+   "nieuw": "Eemsdelta",
+   "jaar": 2021
+  },
+  {
+   "oud": "Delfzijl",
+   "nieuw": "Eemsdelta",
+   "jaar": 2021
+  },
+  {
+   "oud": "Loppersum",
+   "nieuw": "Eemsdelta",
+   "jaar": 2021
+  },
+  {
+   "oud": "Haaren",
+   "nieuw": "Boxtel, Oisterwijk, Tilburg en Vught",
+   "jaar": 2021
+  },
+  {
+   "oud": "Beemster",
+   "nieuw": "Purmerend",
+   "jaar": 2022
+  },
+  {
+   "oud": "Heerhugowaard",
+   "nieuw": "Dijk en Waard",
+   "jaar": 2022
+  },
+  {
+   "oud": "Langedijk",
+   "nieuw": "Dijk en Waard",
+   "jaar": 2022
+  },
+  {
+   "oud": "Boxmeer",
+   "nieuw": "Land van Cuijk",
+   "jaar": 2022
+  },
+  {
+   "oud": "Cuijk",
+   "nieuw": "Land van Cuijk",
+   "jaar": 2022
+  },
+  {
+   "oud": "Grave",
+   "nieuw": "Land van Cuijk",
+   "jaar": 2022
+  },
+  {
+   "oud": "Mill en Sint Hubert",
+   "nieuw": "Land van Cuijk",
+   "jaar": 2022
+  },
+  {
+   "oud": "Sint Anthonis",
+   "nieuw": "Land van Cuijk",
+   "jaar": 2022
+  },
+  {
+   "oud": "Landerd",
+   "nieuw": "Maashorst",
+   "jaar": 2022
+  },
+  {
+   "oud": "Uden",
+   "nieuw": "Maashorst",
+   "jaar": 2022
+  },
+  {
+   "oud": "Weesp",
+   "nieuw": "Amsterdam",
+   "jaar": 2022
+  },
+  {
+   "oud": "Brielle",
+   "nieuw": "Voorne aan Zee",
+   "jaar": 2023
+  },
+  {
+   "oud": "Hellevoetsluis",
+   "nieuw": "Voorne aan Zee",
+   "jaar": 2023
+  },
+  {
+   "oud": "Westvoorne",
+   "nieuw": "Voorne aan Zee",
+   "jaar": 2023
+  }
+ ],
+ "tabellen": {
+  "86453NED": {
+   "thema": "armoede regio",
+   "kort": "Armoede van personen per gemeente en provincie, 2018-2025 (nieuwe armoedemaat)",
+   "eenheid": {
+    "PersonenTotaal_1": "x 1 000"
+   },
+   "let_op": [
+    "Studentenhuishoudens tellen niet mee als arm en ook niet als niet-arm. In studentensteden verlaagt dat het percentage.",
+    {
+     "t": "Langdurig arm = minstens 3 jaar op rij. De cijfers beginnen daarom pas in 2020.",
+     "bij": [
+      "langdurig"
+     ]
+    },
+    {
+     "t": "Deze kolom telt de armen MEE. Voor alleen de groep net boven de grens: --meet bijna-arm.",
+     "bij": [
+      "tot 125"
+     ]
+    },
+    {
+     "t": "Bijna arm = inkomen tot 25 procent boven de grens en te weinig spaargeld. Berekend als 'tot 125%' min 'arm', dus op 0,1 na nauwkeurig.",
+     "bij": [
+      "bijna arm (net",
+      "bijna arm, aantal"
+     ]
+    },
+    "CBS herziet cijfers, ook per gemeente. Vergelijk jaren alleen binnen deze tabel, niet met een ouder rapport of nieuwsbericht (Nederland 2024 stond eerder op 3,1 procent en is nu 3,0).",
+    {
+     "t": "Wijdemeren gaat op 1 januari 2027 op in Hilversum en staat hier nog apart.",
+     "bij": [
+      "wijdemeren",
+      "hilversum"
+     ]
+    }
+   ],
+   "vaak": [
+    "PersonenArmRelatief_22",
+    "PersonenLangdurigArmRelatief_23",
+    "PersonenTot125ArmoedegrensRelatief_36",
+    "PersonenArm_2"
+   ],
+   "namen": {
+    "PersonenArmRelatief_22": "Personen in armoede",
+    "PersonenArm_2": "Personen in armoede, aantal",
+    "PersonenLangdurigArmRelatief_23": "Personen langdurig in armoede",
+    "PersonenLangdurigArm_3": "Personen langdurig in armoede, aantal",
+    "PersonenTot125ArmoedegrensRelatief_36": "Personen arm of bijna arm samen (tot 125% van de grens)",
+    "PersonenTot125Armoedegrens_16": "Personen arm of bijna arm samen, aantal"
+   },
+   "afgeleid": {
+    "bijna-arm": [
+     "PersonenTot125ArmoedegrensRelatief_36",
+     "PersonenArmRelatief_22",
+     "Personen bijna arm (net boven de grens, zonder de armen)"
+    ],
+    "aantal-bijna-arm": [
+     "PersonenTot125Armoedegrens_16",
+     "PersonenArm_2",
+     "Personen bijna arm, aantal (zonder de armen)"
+    ]
+   }
+  },
+  "86454NED": {
+   "thema": "armoede kinderen regio",
+   "kort": "Armoede van kinderen (tot 18 jaar) per gemeente en provincie, 2018-2025",
+   "let_op": [
+    "Het gaat om kinderen tot 18 jaar in een arm huishouden.",
+    {
+     "t": "In kleine gemeenten gaat het om enkele tientallen kinderen. Een sprong van jaar op jaar zegt daar weinig; kijk naar meer jaren.",
+     "bij": [
+      "gemeente"
+     ]
+    },
+    "CBS herziet cijfers. Vergelijk jaren alleen binnen deze tabel, niet met een ouder rapport."
+   ],
+   "vaak": [
+    "KinderenArmRelatief_4",
+    "KinderenArm_2"
+   ],
+   "namen": {
+    "KinderenArmRelatief_4": "Kinderen in armoede",
+    "KinderenArm_2": "Kinderen in armoede, aantal"
+   }
+  },
+  "86127NED": {
+   "thema": "armoede landelijk huurders kopers huur sociale",
+   "kort": "Armoede van personen landelijk: geslacht x leeftijd x huishouden, huurder of koper, 2018-2025",
+   "let_op": [
+    "Studentenhuishoudens tellen niet mee als arm en ook niet als niet-arm.",
+    {
+     "t": "Langdurig arm = minstens 3 jaar op rij. De cijfers beginnen daarom pas in 2020.",
+     "bij": [
+      "langdurig"
+     ]
+    },
+    {
+     "t": "Deze kolom telt de armen MEE. Voor alleen de groep net boven de grens: --meet bijna-arm.",
+     "bij": [
+      "tot 125"
+     ]
+    },
+    {
+     "t": "Bijna arm = inkomen tot 25 procent boven de grens en te weinig spaargeld. Berekend als 'tot 125%' min 'arm', dus op 0,1 na nauwkeurig.",
+     "bij": [
+      "bijna arm (net",
+      "bijna arm, aantal"
+     ]
+    },
+    {
+     "t": "'Huurwoning met huurtoeslag' is niet hetzelfde als sociale huur. Een cijfer voor sociale huurders heeft deze tabel niet.",
+     "bij": [
+      "huurwoning"
+     ]
+    }
+   ],
+   "vaak": [
+    "PersonenArmRelatief_22",
+    "PersonenLangdurigArmRelatief_23",
+    "PersonenTot125ArmoedegrensRelatief_36",
+    "PersonenArm_2"
+   ],
+   "namen": {
+    "PersonenArmRelatief_22": "Personen in armoede",
+    "PersonenArm_2": "Personen in armoede, aantal",
+    "PersonenLangdurigArmRelatief_23": "Personen langdurig in armoede",
+    "PersonenLangdurigArm_3": "Personen langdurig in armoede, aantal",
+    "PersonenTot125ArmoedegrensRelatief_36": "Personen arm of bijna arm samen (tot 125% van de grens)",
+    "PersonenTot125Armoedegrens_16": "Personen arm of bijna arm samen, aantal"
+   },
+   "afgeleid": {
+    "bijna-arm": [
+     "PersonenTot125ArmoedegrensRelatief_36",
+     "PersonenArmRelatief_22",
+     "Personen bijna arm (net boven de grens, zonder de armen)"
+    ],
+    "aantal-bijna-arm": [
+     "PersonenTot125Armoedegrens_16",
+     "PersonenArm_2",
+     "Personen bijna arm, aantal (zonder de armen)"
+    ]
+   }
+  },
+  "86128NED": {
+   "thema": "armoede kinderen landelijk",
+   "kort": "Armoede van kinderen landelijk naar leeftijd en huishouden, 2018-2025",
+   "let_op": [
+    "Het gaat om kinderen tot 18 jaar in een arm huishouden."
+   ]
+  },
+  "86129NED": {
+   "thema": "armoede werkenden zzp zelfstandigen",
+   "kort": "Werkende armen landelijk: werknemer, zzp, bedrijfstak, 2018-2025",
+   "let_op": [
+    "Werkende = iemand van 15 jaar tot AOW-leeftijd die in het jaar hoofdzakelijk van eigen werk leeft. Een bijbaan telt niet.",
+    "Alleen landelijk. Per gemeente bestaat dit niet; 86453NED heeft wel 'SEC: werknemer' en 'SEC: zelfstandige' per gemeente.",
+    {
+     "t": "Percentage en aantal vertellen een ander verhaal: zzp'ers zijn vaker arm, werknemers zijn met meer. Noem beide.",
+     "bij": [
+      "zzp",
+      "werkkring",
+      "arbeidskenmerken"
+     ]
+    }
+   ],
+   "vaak": [
+    "WerkendenArmRelatief_4",
+    "WerkendenArm_2"
+   ],
+   "namen": {
+    "WerkendenArmRelatief_4": "Werkenden in armoede",
+    "WerkendenArm_2": "Werkenden in armoede, aantal"
+   }
+  },
+  "86130NED": {
+   "thema": "armoede inkomenstekort intensiteit",
+   "kort": "Hoe diep is de armoede: inkomenstekort in procent van de armoedegrens, 2018-2025",
+   "standaard": {
+    "DuurArmoede": "Ten minste 1 jaar"
+   },
+   "let_op": [
+    "Het 50e percentiel is de mediaan: de helft van de armen komt meer tekort. Het is geen gemiddelde.",
+    "Een hoger tekort betekent niet meer armen, maar diepere armoede bij wie arm is."
+   ],
+   "vaak": [
+    "IntensiteitVanArmoede50ePercentiel_2"
+   ]
+  },
+  "86135NED": {
+   "thema": "armoede inkomen koopkracht kerncijfers",
+   "kort": "Welvaart van personen, kerncijfers: inkomen, koopkracht, armoede op een rij, 2011-2025",
+   "let_op": [
+    "Armoedecijfers beginnen in 2018, koopkracht in 2012."
+   ],
+   "vaak": [
+    "PersonenArm_7"
+   ]
+  },
+  "83932NED": {
+   "thema": "inkomen huishoudens",
+   "kort": "Inkomen van huishoudens landelijk, naar inkomensklasse en type, 2011-2025",
+   "standaard": {
+    "Inkomensbegrippen": "Gestandaardiseerd inkomen"
+   },
+   "let_op": [
+    "Standaard gekozen: GESTANDAARDISEERD inkomen, gecorrigeerd voor grootte van het huishouden. Dat is geen bedrag dat op een rekening staat. Voor 'wat krijgt een huishouden binnen': kies Besteedbaar inkomen.",
+    "Bedragen zijn niet gecorrigeerd voor inflatie. Schrijf over 'erop vooruitgaan' met de koopkrachttabel 83781NED.",
+    {
+     "t": "Kies de mediaan ('de middelste'), niet het gemiddelde: enkele zeer hoge inkomens trekken het gemiddelde omhoog.",
+     "bij": [
+      "gemiddeld"
+     ]
+    }
+   ],
+   "vaak": [
+    "MediaanInkomen_5"
+   ]
+  },
+  "83931NED": {
+   "thema": "inkomen personen",
+   "kort": "Persoonlijk inkomen landelijk, naar geslacht en kenmerk, 2011-2025",
+   "standaard": {
+    "Inkomensbegrippen": "Persoonlijk inkomen"
+   },
+   "let_op": [
+    "Persoonlijk inkomen is per persoon en zegt weinig over welvaart: een partner met een hoog inkomen telt niet mee.",
+    "Bedragen zijn niet gecorrigeerd voor inflatie."
+   ]
+  },
+  "86380NED": {
+   "thema": "inkomen regio gemeente",
+   "kort": "Inkomen van huishoudens per gemeente en provincie, met tien inkomensgroepen, 2011-2025",
+   "keuzehulp": {
+    "Populatie": "Gemeenten vergelijken: neem EXCL. studenten, anders lijken studentensteden arm. Aansluiten bij het landelijke cijfer: neem INCL. studenten."
+   },
+   "let_op": [
+    "Bedragen zijn niet gecorrigeerd voor inflatie.",
+    {
+     "t": "Kies de mediaan, niet het gemiddelde: enkele zeer hoge inkomens trekken het gemiddelde omhoog.",
+     "bij": [
+      "gemiddeld"
+     ]
+    },
+    "Vermeld of studenten wel of niet meetellen.",
+    {
+     "t": "De tien groepen zijn landelijk even groot. Staat er 15 bij de 1e groep, dan heeft 15 procent van de huishoudens daar een inkomen in de laagste 10 procent van Nederland.",
+     "bij": [
+      "groep"
+     ]
+    },
+    {
+     "t": "Gestandaardiseerd is een rekenbedrag, geen salaris. Voor 'wat heeft een gezin te besteden': kolom 6 (besteedbaar) met --kies \"Type: Paar, met kind(eren)\".",
+     "bij": [
+      "gestandaardiseerd"
+     ]
+    }
+   ],
+   "vaak": [
+    "MediaanGestandaardiseerdInkomen_4",
+    "MediaanBesteedbaarInkomen_6"
+   ]
+  },
+  "86381NED": {
+   "thema": "inkomen personen regio",
+   "kort": "Persoonlijk inkomen per gemeente en provincie, 2011-2025",
+   "let_op": [
+    "Persoonlijk inkomen is per persoon en zegt weinig over welvaart van het huishouden."
+   ]
+  },
+  "83834NED": {
+   "thema": "vermogen landelijk",
+   "kort": "Vermogen van huishoudens landelijk: spaargeld, eigen huis, schulden, 2006-2025",
+   "let_op": [
+    "Vermogen is bezit min schuld op 1 januari, inclusief de eigen woning. Een stijging komt vaak door huizenprijzen.",
+    "Pensioenpotten staan niet in de opsomming van bezittingen.",
+    {
+     "t": "Kies de mediaan; het gemiddelde ligt ruim twee keer zo hoog (2025: mediaan 169.100, gemiddelde 378.600 euro).",
+     "bij": [
+      "gemiddeld"
+     ]
+    },
+    "Breuk in 2011: vanaf dat jaar zijn spaargeld en schulden vollediger waargenomen. Begin een reeks bij 2011.",
+    {
+     "t": "Per onderdeel (spaargeld, effecten, eigen huis) tellen alleen huishoudens mee die dat onderdeel HEBBEN. Haal ook kolom 1 op om te zien hoeveel dat er zijn.",
+     "bij": [
+      "bezittingen",
+      "tegoeden",
+      "effecten",
+      "eigen woning",
+      "onroerend",
+      "schuld",
+      "belang",
+      "vermogensbestanddelen=*"
+     ]
+    }
+   ],
+   "vaak": [
+    "MediaanVermogen_4"
+   ],
+   "standaard": {
+    "Vermogensbestanddelen": "Vermogen"
+   }
+  },
+  "83835NED": {
+   "thema": "vermogen klassen verdeling",
+   "kort": "Vermogen van huishoudens naar vermogensklasse, 2006-2025",
+   "let_op": [
+    "Vermogen is inclusief de eigen woning.",
+    "Breuk in 2011: begin een reeks bij 2011."
+   ]
+  },
+  "86379NED": {
+   "thema": "vermogen regio gemeente",
+   "kort": "Vermogen van huishoudens per gemeente en provincie, 2006-2025",
+   "let_op": [
+    "Vermogen is inclusief de eigen woning. Verschil tussen gemeenten is voor een groot deel verschil in eigen huizen en huizenprijzen.",
+    {
+     "t": "Kies de mediaan, niet het gemiddelde.",
+     "bij": [
+      "gemiddeld"
+     ]
+    },
+    "Breuk in 2011: begin een reeks bij 2011."
+   ],
+   "vaak": [
+    "MediaanVermogen_5"
+   ]
+  },
+  "84476NED": {
+   "thema": "ongelijkheid inkomen vermogen gini top 1 procent",
+   "kort": "Ongelijkheid: Gini, aandeel top 10, 1 en 0,1 procent, inkomen en vermogen, 2011-2025",
+   "keuzehulp": {
+    "InkomensEnVermogensbegrippen": "Voor inkomen: 'Gestandaardiseerd inkomen' (na belasting en uitkeringen). Voor vermogen: 'Vermogen'. De uitkomsten liggen ver uit elkaar."
+   },
+   "let_op": [
+    "Gini loopt van 0 (iedereen evenveel) tot 1 (een huishouden heeft alles). Een verschil van 0,00x is geen nieuws.",
+    "Noem altijd of het om inkomen of vermogen gaat: vermogen is veel schever verdeeld (2025: 0,714 tegen 0,288).",
+    "Aandeel van de top: deel 'bedrag top' door 'totaal bedrag' uit hetzelfde jaar.",
+    {
+     "t": "Inkomensongelijkheid piekte in 2014, 2017, 2019 en 2023. Volgens CBS door belastingvoordelen voor directeuren met een eigen bv. Neem zo'n piekjaar niet als begin of eind van een trend. Het voorlopige cijfer over 2024 was eerst 0,308 en is nu 0,288.",
+     "bij": [
+      "gestandaardiseerd"
+     ]
+    }
+   ],
+   "vaak": [
+    "Ginicoefficient_1"
+   ]
+  },
+  "83781NED": {
+   "thema": "koopkracht",
+   "kort": "Koopkracht van personen naar huishouden en inkomensbron, 2012-2025",
+   "let_op": [
+    "De koopkracht is al gecorrigeerd voor inflatie. Trek er geen inflatie meer af.",
+    "Dit is de verandering van jaar op jaar bij dezelfde mensen. Tel jaren niet bij elkaar op.",
+    "Het cijfer is een mediaan: de helft ging er meer op vooruit, de helft minder of achteruit.",
+    "Voor 'ging iedereen erop vooruit?': haal kolom 2 (deel met koopkrachtdaling) op."
+   ],
+   "vaak": [
+    "MedianeKoopkrachtontwikkeling_1"
+   ]
+  },
+  "83779NED": {
+   "thema": "koopkracht",
+   "kort": "Koopkracht van personen naar leeftijd, geslacht en positie, 2012-2025",
+   "let_op": [
+    "De koopkracht is al gecorrigeerd voor inflatie.",
+    "Verandering van jaar op jaar; tel jaren niet bij elkaar op."
+   ]
+  },
+  "85984NED": {
+   "thema": "wijken buurten armoede inkomen vermogen",
+   "kort": "Kerncijfers wijken en buurten 2024: nieuwste editie MET inkomen, armoede en vermogen",
+   "editie_ok": true,
+   "let_op": [
+    "Gebruik voor inkomen en armoede per buurt deze editie (2024). In de edities 2025 en 2026 zijn die kolommen nog leeg.",
+    "Het armoedecijfer is hier nog de eerste versie (Nederland 3,1 procent). In 86453NED is 2024 herzien naar 3,0. Ook gemeenten wijken af (Den Haag: hier 6,4, herzien 6,1). Vergelijk een buurt dus met Nederland uit DEZE tabel.",
+    {
+     "t": "Deze kolom telt de armen NIET mee. Trek er niets van af. (In 86453NED zit 'tot 125%' wel met de armen erbij.)",
+     "bij": [
+      "bijna arm"
+     ]
+    },
+    {
+     "t": "Gemiddeld inkomen wordt alleen gegeven vanaf 2.500 inwoners. De meeste buurten hebben er geen; gebruik wijken of kolom 84 (deel met laag inkomen).",
+     "bij": [
+      "gemiddeld inkomen",
+      "gestandaardiseerd inkomen"
+     ]
+    },
+    "Buurtgrenzen veranderen. Vergelijk edities van verschillende jaren niet per buurt zonder de kolom 'Indelingswijziging' te controleren.",
+    "Bij een opvallende buurt: eerst cbs.py profiel <code>. Noem het aantal inwoners erbij en wees voorzichtig met herkenbare bewoners."
+   ],
+   "vaak": [
+    "PersonenInArmoede_81",
+    "PersonenTot25BovenArmoedegrens_82",
+    "k_40HuishoudensMetLaagsteInkomen_84",
+    "MediaanVermogenVanParticuliereHuish_86",
+    "AantalInwoners_5",
+    "InBezitWoningcorporatie_49"
+   ],
+   "inwoners": "AantalInwoners_5",
+   "namen": {
+    "PersonenInArmoede_81": "Personen in armoede",
+    "PersonenTot25BovenArmoedegrens_82": "Personen bijna arm (tot 25% boven de grens, zonder de armen)"
+   }
+  },
+  "86165NED": {
+   "thema": "wijken buurten",
+   "kort": "Kerncijfers wijken en buurten 2025: bevolking, wonen, auto's (inkomen en armoede nog leeg)",
+   "editie_ok": true,
+   "let_op": [
+    "Inkomen, armoede en vermogen zijn in deze editie nog niet gevuld. Gebruik daarvoor 85984NED (2024)."
+   ]
+  },
+  "86358NED": {
+   "thema": "wijken buurten",
+   "kort": "Kerncijfers wijken en buurten 2026: vooral bevolking (veel kolommen nog leeg)",
+   "let_op": [
+    "Veel kolommen zijn nog leeg, waaronder inkomen, armoede en afstanden."
+   ]
+  },
+  "86296NED": {
+   "thema": "wijken buurten welvaart status ses",
+   "kort": "Sociaal-economische status (SES-WOA) per wijk en buurt, 2014-2024",
+   "let_op": [
+    "De score combineert welvaart, opleiding en arbeidsverleden. Het is geen armoedecijfer.",
+    "Bij de scores horen een onder- en bovengrens (95%-interval). Overlappen die, dan is er geen aantoonbaar verschil.",
+    "Het laatste jaar is voorlopig."
+   ]
+  },
+  "82015NED": {
+   "thema": "bijstand uitkering regio gemeente",
+   "kort": "Bijstandsuitkeringen per gemeente, per maand vanaf 2011",
+   "let_op": [
+    "Dit telt uitkeringen, geen personen: een paar is een uitkering.",
+    "Bijstand is niet hetzelfde als armoede: 34 procent van de armen leefde in 2025 vooral van werk.",
+    "Aantallen: deel door het aantal inwoners of huishoudens voordat je gemeenten vergelijkt.",
+    "De laatste maanden zijn voorlopig en er alleen voor heel Nederland."
+   ],
+   "vaak": [
+    "AantalBijstandsuitkeringen_1"
+   ]
+  },
+  "84924NED": {
+   "thema": "schuld schuldsanering regio",
+   "kort": "Uitgesproken wettelijke schuldsaneringen (Wsnp) per regio, 1999-2025",
+   "let_op": [
+    "Alleen wettelijke schuldsanering door de rechter: het topje van de schuldenproblematiek. Een daling betekent niet dat er minder schulden zijn."
+   ]
+  },
+  "86270NED": {
+   "thema": "nabijheid voorzieningen vervoer wijken buurten",
+   "kort": "Afstand tot huisarts, winkel, school, station per wijk en buurt, 2025",
+   "let_op": [
+    "Gemiddelde afstand over de weg van alle inwoners. Zegt niets over busdiensten of kosten."
+   ]
+  },
+  "84707NED": {
+   "thema": "vervoer openbaar vervoer reizen",
+   "kort": "Verkeersdeelname en ov-gebruik naar persoonskenmerk, 2018-2025",
+   "standaard": {
+    "Marges": "Waarde",
+    "Populatie": "Populatie: 6 jaar of ouder"
+   },
+   "let_op": [
+    "Methodebreuk in 2024 en 2025: CBS heeft gecorrigeerd, maar geeft er geen marges bij. Wees terughoudend met een trend over 2023-2024.",
+    "Steekproef: kijk ook naar Marges = Ondergrens en Bovengrens."
+   ]
+  },
+  "86131NED": {
+   "thema": "armoede regio",
+   "kort": "oude editie",
+   "stop": "De hackathonpagina linkt nog naar deze tabel, maar die eindigt bij 2024. Gebruik 86453NED (regio 2026, met 2025). De cijfers over 2024 zijn daar definitief."
+  },
+  "86132NED": {
+   "thema": "armoede kinderen regio",
+   "kort": "oude editie",
+   "stop": "Gebruik de opvolger 86454NED (regio 2026, met 2025)."
+  },
+  "86202NED": {
+   "thema": "laag inkomen",
+   "kort": "oude maat",
+   "stop": "Dit is de OUDE maat (lage-inkomensgrens), die CBS niet meer bijwerkt. Er is geen opvolger met dezelfde definitie. Voor 'langdurig arm' per gemeente: 86453NED, kolom PersonenLangdurigArmRelatief_23. Zet oud en nieuw nooit in een reeks: oud telt huishoudens en 4 jaar of langer, nieuw telt personen en minstens 3 jaar, en rekent spaargeld mee."
+  },
+  "83841NED": {
+   "thema": "laag inkomen",
+   "kort": "oude maat",
+   "stop": "Oude maat (lage-inkomensgrens), niet meer bijgewerkt. Gebruik voor armoede 86127NED. Zet oud en nieuw nooit in een reeks."
+  },
+  "83842NED": {
+   "thema": "laag inkomen",
+   "kort": "oude maat",
+   "stop": "Oude maat (lage-inkomensgrens), niet meer bijgewerkt. Gebruik voor armoede 86127NED. Zet oud en nieuw nooit in een reeks."
+  },
+  "83843NED": {
+   "thema": "laag inkomen",
+   "kort": "oude maat",
+   "stop": "Oude maat (lage-inkomensgrens), niet meer bijgewerkt. Gebruik voor armoede 86127NED. Zet oud en nieuw nooit in een reeks."
+  }
+ },
+ "energie": {
+  "titel": "Monitor Energiearmoede 2019-2024 (CBS-maatwerk, juli 2026; staat niet in StatLine)",
+  "bron": "CBS, Monitor Energiearmoede 2019-2024, tabel 3",
+  "url": "https://www.cbs.nl/nl-nl/maatwerk/2026/30/monitor-energiearmoede-2019-2024",
+  "opgehaald": "26-12-2026",
+  "jaar_buurt": "2024",
+  "voorlopig": [
+   "2023",
+   "2024"
+  ],
+  "maten": {
+   "energiearm": "Energiearm: laag inkomen met hoge energiekosten en/of een energetisch slecht huis (LIHE en/of LILEK)",
+   "lihe": "Laag inkomen en hoge energiekosten (LIHE)",
+   "lilek": "Laag inkomen en energetisch slecht huis (LILEK)",
+   "heq": "Hoge energiequote: minstens 10 procent van het budget naar energie, ook bij hogere inkomens (HEq)",
+   "lekwi": "Slecht huis en weinig mogelijkheden om te verduurzamen (LEKWI)",
+   "risico": "Risico op energiearmoede (laag middeninkomen)",
+   "laag_inkomen": "Laag inkomen volgens deze monitor",
+   "energiequote": "Gemiddeld deel van het budget dat naar energie gaat",
+   "huishoudens": "Aantal huishoudens in de monitor"
+  },
+  "let_op": [
+   "Dit gaat over HUISHOUDENS. Armoedecijfers van CBS gaan over PERSONEN. Zet die percentages niet naast elkaar alsof ze hetzelfde tellen.",
+   "De monitor dekt 7,4 van de 8,4 miljoen huishoudens. Gebruik percentages. Voor een landelijk aantal: TNO schaalt op naar alle huishoudens (502 duizend in 2024, 503 duizend in 2025).",
+   "2023 en 2024 zijn voorlopig. Over 2025 bestaat alleen een schatting van TNO; die staat hierboven als je gemeenten of Nederland opvraagt.",
+   "Alle jaren zijn in juli 2026 opnieuw berekend. Vergelijk niet met eerdere edities (2024 heette toen nog 6,1 procent).",
+   "In 2022 en 2023 drukten energietoeslag en prijsplafond het cijfer. De stijging naar 2024 komt samen met het wegvallen daarvan."
+  ],
+  "bestand": "energiearmoede",
+  "eenheid": {
+   "huishoudens": "x 1 000 huishoudens"
+  },
+  "let_op_buurt": "Wijk en buurt: 3 van de 4 gebieden hebben geen cijfer, omdat er te weinig huishoudens zijn. Geen cijfer is niet nul."
+ },
+ "profiel": {
+  "tabel": "85984NED",
+  "kolommen": [
+   [
+    "AantalInwoners_5",
+    "Inwoners",
+    null
+   ],
+   [
+    "k_0Tot15Jaar_8",
+    "% kinderen tot 15 jaar",
+    "AantalInwoners_5"
+   ],
+   [
+    "k_65JaarOfOuder_12",
+    "% 65 jaar of ouder",
+    "AantalInwoners_5"
+   ],
+   [
+    "EuropaExclusiefNederland_23",
+    "% geboren in ander Europees land",
+    "AantalInwoners_5"
+   ],
+   [
+    "BuitenEuropa_24",
+    "% geboren buiten Europa",
+    "AantalInwoners_5"
+   ],
+   [
+    "HuishoudensTotaal_29",
+    "Huishoudens",
+    null
+   ],
+   [
+    "Eenpersoonshuishoudens_30",
+    "% eenpersoonshuishoudens",
+    "HuishoudensTotaal_29"
+   ],
+   [
+    "HuurwoningenTotaal_48",
+    "% huurwoningen",
+    null
+   ],
+   [
+    "InBezitWoningcorporatie_49",
+    "% woningen van corporatie",
+    null
+   ],
+   [
+    "GemiddeldeWOZWaardeVanWoningen_39",
+    "Gemiddelde WOZ-waarde (x 1.000 euro)",
+    null
+   ],
+   [
+    "PersonenInArmoede_81",
+    "% personen in armoede",
+    null
+   ],
+   [
+    "PersonenTot25BovenArmoedegrens_82",
+    "% personen bijna arm",
+    null
+   ],
+   [
+    "k_40HuishoudensMetLaagsteInkomen_84",
+    "% huishoudens bij landelijk laagste 40% inkomen",
+    null
+   ],
+   [
+    "MediaanVermogenVanParticuliereHuish_86",
+    "Mediaan vermogen (x 1.000 euro)",
+    null
+   ]
+  ]
+ },
+ "auto": {
+  "titel": "Huishoudens zonder auto op 1 januari 2025 (CBS-maatwerk voor de Barrierescan, april 2026; staat niet in StatLine)",
+  "bron": "CBS, Gegevensaanlevering ten behoeve van Barrierescan 2026, tabel 1",
+  "url": "https://www.cbs.nl/nl-nl/maatwerk/2026/16/gegevensaanlevering-ten-behoeve-van-barrierescan-2026",
+  "opgehaald": "26-12-2026",
+  "jaar_buurt": "2025",
+  "voorlopig": [],
+  "bestand": "auto",
+  "eenheid": {
+   "huishoudens": "huishoudens"
+  },
+  "maten": {
+   "zonder_auto": "Huishoudens zonder auto",
+   "huishoudens": "Aantal huishoudens"
+  },
+  "let_op": [
+   "Geen auto is geen vervoersarmoede. In een stad met goed ov is het vaak een keuze.",
+   "Auto's van de zaak met bijtelling tellen mee als auto.",
+   "Berekend als 100 min het CBS-percentage 'met auto'."
+  ],
+  "let_op_buurt": "De buurtcodes zijn die van 2024, ook al noemt het bestand 2025. Buurten met minder dan 50 huishoudens hebben geen cijfer."
+ }
+}
