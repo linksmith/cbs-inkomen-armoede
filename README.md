@@ -77,3 +77,7 @@ Getest met GLM 5.4 in OpenCode 1.19.6 (24 vragen) en 2.6.7 (3 vragen) op Linux, 
 Het script gebruikt alleen de standaardbibliotheek van Python (3.9 of nieuwer). `kennis/tabellen.json` bevat de waarschuwingen per tabel, `references/` de achtergrond. Meegeleverd zijn kopieën van de CBS-monitor energiearmoede (tabel 3), de TNO-schatting voor 2025 per gemeente, het autobezit per buurt (CBS, Barrierescan 2026) en de gemeentegrenzen van 2026 (CBS en Kadaster, via PDOK).
 
 Bronnen van de cijfers: CBS, en TNO voor de schatting van energiearmoede in 2025. Dit is geen product van het CBS. Het CBS heeft de uitleg en de waarschuwingen nog niet nagelezen.
+
+## Licentie
+
+Het script en de teksten mag je gebruiken, aanpassen en delen onder de [MIT-licentie](LICENSE). De meegeleverde cijfers en gemeentegrenzen in de map `data` vallen onder [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl): hergebruik mag, als je [het CBS als bron noemt](https://www.cbs.nl/nl-nl/over-ons/website/copyright).
